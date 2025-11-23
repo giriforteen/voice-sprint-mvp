@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/voice-sprint-mvp/static/css/main.f1cd58f6.css",
+    "main.js": "/voice-sprint-mvp/static/js/main.77986020.js",
+    "index.html": "/voice-sprint-mvp/index.html",
+    "main.f1cd58f6.css.map": "/voice-sprint-mvp/static/css/main.f1cd58f6.css.map",
+    "main.77986020.js.map": "/voice-sprint-mvp/static/js/main.77986020.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f1cd58f6.css",
+    "static/js/main.77986020.js"
+  ]
+}
